@@ -7,3 +7,6 @@
 2. Extract physiological regressor files
 - use the wrapper function get_physio_regressor_files.m to call function extractCMRRPhysio.m. The function will extract the physiological regressor files, as well as BIDSifying them. Probably not perfect and could probably use a refinement
 - note, you can only use this function on a subject once. Running a second time will require a reset of the data back to its form, prior to running the function
+- there is a secret BIDS ignore file to ignore the physiol files for now.
+
+## Next: go to cluster-scripts to run the BIDS validator
